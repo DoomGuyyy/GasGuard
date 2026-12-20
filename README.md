@@ -5,7 +5,7 @@ An ESP32 and MQ-2 based LPG gas leak detector that warns people nearby with a re
 **Detect · Alert · Notify**
 
 <p align="center">
-  <img src="images/gasguardbanner.png" alt="GasGuard prototype" width="45%">
+  <img src="images/gasguardbanner.png" alt="gasguardbanner.png" width="45%">
 </p>
 
 ## Aim
