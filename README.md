@@ -70,7 +70,7 @@ Full list and notes: [`hardware/components.md`](hardware/components.md)
 ## Circuit
 
 <p align="center">
-  <img src="hardware/circuit-diagram.png" alt="GasGuard circuit diagram" width="90%">
+  <img src="circuit-diagram.png" alt="GasGuard circuit diagram" width="90%">
 </p>
 
 | Device | ESP32 pin | Note |
